@@ -16,7 +16,7 @@
 <br />
 
 > A REST API that stores happy thoughts, users and likes.
-> It works together with the [Happy Thoughts app](https://github.com/KausarShangareeva/js-project-happy-thoughts).
+> It works together with the [Happy Thoughts app](https://github.com/KausarShangareeva/technigo-happy-thoughts).
 
 <br />
 
@@ -53,7 +53,7 @@
 ## 📁 Project Structure
 
 ```
-js-project-api-express.js/
+technigo-happy-thoughts-api/
 └── backend/
     ├── server.js       # Models, routes and validation
     ├── data.json       # Sample thoughts
@@ -67,8 +67,8 @@ js-project-api-express.js/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/js-project-api-express.js.git
-cd js-project-api-express.js
+git clone https://github.com/KausarShangareeva/technigo-happy-thoughts-api.git
+cd technigo-happy-thoughts-api
 ```
 
 **2. Install dependencies**

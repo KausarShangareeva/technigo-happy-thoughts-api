@@ -2,13 +2,13 @@
   "name": "kausar",
   "version": "1.0.0",
   "description": "Project API",
-  "homepage": "https://github.com/KausarShangareeva/js-project-api-express.js#readme",
+  "homepage": "https://github.com/KausarShangareeva/technigo-happy-thoughts-api#readme",
   "bugs": {
-    "url": "https://github.com/KausarShangareeva/js-project-api-express.js/issues"
+    "url": "https://github.com/KausarShangareeva/technigo-happy-thoughts-api/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KausarShangareeva/js-project-api-express.js.git"
+    "url": "git+https://github.com/KausarShangareeva/technigo-happy-thoughts-api.git"
   },
   "license": "ISC",
   "author": "",
