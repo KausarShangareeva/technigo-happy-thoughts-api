@@ -1,46 +1,127 @@
-# Happy Thoughts API
+<div align="center">
 
-Hi there! I built this Happy Thoughts API as part of my Technigo JavaScript Bootcamp 2025 journey. This is a RESTful API built with Express.js and MongoDB that lets users create, read, update, and delete happy thoughts, as well as like them.
+<br />
 
-## Key Features
+# 💌 Happy Thoughts API
 
-- Full CRUD operations: Create, Read, Update, and Delete thoughts
-- Like (heart) a thought
-- Data stored in MongoDB with Mongoose models
-- Input validation (message must be 5-140 characters)
-- Error handling with proper HTTP status codes
-- Database seeding with sample data
+### _The backend for Happy Thoughts_
 
-## Tech Stack
+<br />
 
-- Node.js
-- Express.js
-- MongoDB + Mongoose
-- dotenv
+![Node.js](https://img.shields.io/badge/Node.js-API-3A3A3A?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4-3A3A3A?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![bcrypt](https://img.shields.io/badge/bcrypt-Passwords-FF9A9A?style=flat-square)
 
-## API Endpoints
+<br />
 
-| Method | Path | Description |
-|--------|------|-------------|
-| GET | `/` | API documentation |
-| GET | `/thoughts` | Get all thoughts (newest first, limit 20) |
-| GET | `/thoughts/:id` | Get a single thought by ID |
-| POST | `/thoughts` | Create a new thought |
-| PATCH | `/thoughts/:id` | Update a thought |
-| DELETE | `/thoughts/:id` | Delete a thought |
-| POST | `/thoughts/:id/like` | Like a thought (+1 heart) |
+> A REST API that stores happy thoughts, users and likes.
+> It works together with the [Happy Thoughts app](https://github.com/KausarShangareeva/js-project-happy-thoughts).
 
-## Getting Started
+<br />
 
-1. Install dependencies: `npm install`
-2. Create a `.env` file with your MongoDB connection string:
-   ```
-   MONGO_URL=mongodb+srv://your-connection-string
-   RESET_DB=true
-   ```
-3. Start the server: `npm run dev`
-4. After seeding, set `RESET_DB=false` in `.env`
+🎓 _Built during the **Technigo JavaScript Development Bootcamp**._
 
-## View it live
+<br />
 
-Backend: _add your Render link here_
+</div>
+
+---
+
+## ✨ Features
+
+- **🔄 Full CRUD** — create, read, update and delete thoughts
+- **❤️ Likes** — add a heart to any thought
+- **🔐 Accounts** — sign up and log in; passwords are hashed with bcrypt
+- **🛡️ Protected routes** — you need to be logged in to post, edit or delete
+- **✅ Validation** — a message has 5 to 140 characters
+- **🌱 Sample data** — fill the database with one setting
+
+---
+
+## 🧰 Tools & Tech Stack
+
+| Layer        | Tools                     |
+| ------------ | ------------------------- |
+| **Server**   | Node.js, Express 4, Babel |
+| **Database** | MongoDB with Mongoose     |
+| **Security** | bcrypt, access tokens     |
+| **Tooling**  | Nodemon, dotenv           |
+
+---
+
+## 📁 Project Structure
+
+```
+js-project-api-express.js/
+└── backend/
+    ├── server.js       # Models, routes and validation
+    ├── data.json       # Sample thoughts
+    └── package.json
+```
+
+---
+
+## 🚀 Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/KausarShangareeva/js-project-api-express.js.git
+cd js-project-api-express.js
+```
+
+**2. Install dependencies**
+
+```bash
+cd backend
+npm install
+```
+
+**3. Configure environment variables**
+
+Create `backend/.env`:
+
+```env
+MONGO_URL=mongodb://localhost:27017/happy-thoughts
+PORT=3000
+
+# Set to true once to fill the database with sample data
+RESET_DB=false
+```
+
+> ⚠️ `RESET_DB=true` replaces the saved thoughts with sample data each time the server starts.
+
+**4. Run the server**
+
+```bash
+npm run dev
+```
+
+Open **http://localhost:3000**
+
+---
+
+## 📡 Endpoints
+
+| Method   | Path                 | Description       | Login |
+| -------- | -------------------- | ----------------- | ----- |
+| `GET`    | `/`                  | API documentation | —     |
+| `POST`   | `/register`          | Create an account | —     |
+| `POST`   | `/login`             | Log in            | —     |
+| `GET`    | `/thoughts`          | Latest thoughts   | —     |
+| `GET`    | `/thoughts/:id`      | One thought       | —     |
+| `POST`   | `/thoughts`          | Create a thought  | Yes   |
+| `PATCH`  | `/thoughts/:id`      | Update a thought  | Yes   |
+| `DELETE` | `/thoughts/:id`      | Delete a thought  | Yes   |
+| `POST`   | `/thoughts/:id/like` | Add a heart       | —     |
+
+---
+
+<div align="center">
+
+<br />
+
+Small messages, big smiles 💌
+
+</div>
